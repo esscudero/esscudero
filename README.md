@@ -18,5 +18,4 @@
 
 ###
 
-<p align="center"> https://escudero.lat </p>
 
